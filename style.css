@@ -365,3 +365,11 @@ footer {
   .hero .hero-copy h1 br { display: initial; }
   .hero-bottom { flex-wrap: wrap; gap: 8px 16px; }
 }
+
+/* Between Dreams: fill the card; gallery retains full screenshots. */
+.project-card[data-id="between-dreams"] .cover img {
+  object-fit: cover !important;
+  object-position: center top !important;
+}
+
+.project-card[data-id="finova"] .cover img { object-fit: cover !important; object-position: center top !important; }
