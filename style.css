@@ -373,3 +373,9 @@ footer {
 }
 
 .project-card[data-id="finova"] .cover img { object-fit: cover !important; object-position: center top !important; }
+
+/* Territory project cover; gallery shows full screenshots. */
+.project-card[data-id="studio"] .cover img {
+  object-fit: cover !important;
+  object-position: center top !important;
+}
